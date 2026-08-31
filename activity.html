@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Activity</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <!-- KIRI -->
+        <div class="left-navbar">
+
+            <!-- LOGO -->
+            <div class="logo">
+                FINANCE
+            </div>
+
+            <!-- SWITCH -->
+            <label class="switch">
+
+                <input type="checkbox" id="themeToggle">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <!-- MENU -->
+        <ul class="nav-links">
+
+            <li>
+                <a href="activity.html">
+                    Activity
+                </a>
+            </li>
+
+            <li>
+                <a href="wallet.html">
+                    My Wallet
+                </a>
+            </li>
+
+            <li>
+                <a href="account.html">
+                    Account
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ACTIVITY -->
+    <section class="activity-section">
+
+        <h2>
+            Activity
+        </h2>
+
+        <!-- LIST -->
+        <div id="activityList">
+
+        </div>
+
+    </section>
+
+    <!-- BUTTON PLUS -->
+    <button class="add-button" id="openPopup">
+        +
+    </button>
+
+    <!-- POPUP -->
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <h2>
+                Tambah Transaksi
+            </h2>
+
+            <!-- TYPE -->
+            <select id="type">
+
+                <option value="Pemasukan">
+                    Pemasukan
+                </option>
+
+                <option value="Pengeluaran">
+                    Pengeluaran
+                </option>
+
+            </select>
+
+            <!-- MONEY INPUT -->
+            <div class="money-input">
+
+                <span>
+                    Rp
+                </span>
+
+                <input
+                    type="text"
+                    id="amount"
+                    placeholder="0"
+                >
+
+            </div>
+
+            <!-- DATE -->
+            <input
+                type="date"
+                id="date"
+            >
+
+            <!-- NOTE -->
+            <textarea
+                id="note"
+                placeholder="Catatan"
+            ></textarea>
+
+            <!-- BUTTON -->
+            <div class="popup-buttons">
+
+                <button id="cancelButton">
+                    Cancel
+                </button>
+
+                <button id="saveButton">
+                    Simpan
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
